@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Shreya11G/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0605-can-place-flowers](https://github.com/Shreya11G/LeetCode/tree/master/0605-can-place-flowers) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Shreya11G/LeetCode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shreya11G/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Shreya11G/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shreya11G/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Li Chao Tree
 |  |
