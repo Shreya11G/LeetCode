@@ -84,4 +84,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0334-increasing-triplet-subsequence](https://github.com/Shreya11G/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shreya11G/LeetCode/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shreya11G/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
