@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/Shreya11G/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Shreya11G/LeetCode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Shreya11G/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
+| [1732-find-the-highest-altitude](https://github.com/Shreya11G/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shreya11G/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Shreya11G/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shreya11G/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Shreya11G/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [1004-max-consecutive-ones-iii](https://github.com/Shreya11G/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+| [1732-find-the-highest-altitude](https://github.com/Shreya11G/LeetCode/tree/master/1732-find-the-highest-altitude) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shreya11G/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shreya11G/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Li Chao Tree
