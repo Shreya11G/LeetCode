@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/Shreya11G/LeetCode/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/Shreya11G/LeetCode/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/Shreya11G/LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [1004-max-consecutive-ones-iii](https://github.com/Shreya11G/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Shreya11G/LeetCode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shreya11G/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Shreya11G/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Shreya11G/LeetCode/tree/master/0238-product-of-array-except-self) |
+| [1004-max-consecutive-ones-iii](https://github.com/Shreya11G/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Shreya11G/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shreya11G/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Li Chao Tree
@@ -126,10 +128,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Shreya11G/LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [1004-max-consecutive-ones-iii](https://github.com/Shreya11G/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Shreya11G/LeetCode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 ## Simulation
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Shreya11G/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Shreya11G/LeetCode/tree/master/3894-traffic-signal-color) |
+## Binary Search
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/Shreya11G/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
